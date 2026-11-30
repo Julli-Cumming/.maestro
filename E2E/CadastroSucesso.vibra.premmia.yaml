@@ -1,5 +1,5 @@
 appId: com.brapp.work
-name: CadastrocomSucesso
+name: CadastrocomSucesso.yaml
 ---
 - launchApp:
     clearState: true
